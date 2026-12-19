@@ -36,9 +36,6 @@ python WHOAMI.py
 
 
 
-\## Screenshot
+## Screenshot
 
-
-
-!\[WHOAMI Screenshot](images/WHOAMI-DDoS.png)
-
+![WHOAMI Screenshot](WHOAMI.png)
