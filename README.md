@@ -1,3 +1,8 @@
+## Screenshot
+
+![WHOAMI Screenshot](WHOAMI.png)
+
+
 \# WHOAMI
 
 
@@ -36,6 +41,3 @@ python WHOAMI.py
 
 
 
-## Screenshot
-
-![WHOAMI Screenshot](WHOAMI.png)
