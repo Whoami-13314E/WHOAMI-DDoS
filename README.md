@@ -34,7 +34,6 @@ Run the Python file:
 
 ```bash
 git clone https://github.com/Whoami-13314E/WHOAMI-DDoS.git 
-
 cd WHOAMI-DDoS 
 python WHOAMI.py
 ```
